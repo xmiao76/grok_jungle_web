@@ -126,6 +126,6 @@ npx wrangler pages deploy public --project-name grok-jungle --branch main
 
 Build command on Pages is empty. Output directory is `public`. WASM is served as `application/wasm` via `public/_headers`.
 
-The production site was deployed on 2026-11-29 (deployment `9c05cd5e`, branch `main`) and serves this build, including the component hash above. A Chromium check of https://grok-jungle.pages.dev returned HTTP 200, loaded the engine, and finished an Easy AI-vs-AI game (Red won by den in 91 plies). The same upload is also the `Arena-WebAssembly` preview at https://arena-webassembly.grok-jungle.pages.dev. Edge, Firefox, and Safari were not run in this environment.
+The production site was redeployed on 2026-11-29 from `main` after merge commit `1a4a923` (pull request #1). Deployment `a4e6563c` is live at https://grok-jungle.pages.dev and serves this build, including the component hash above. A Chromium check returned HTTP 200, loaded the engine, and finished an Easy AI-vs-AI game (Red won by den in 91 plies). Edge, Firefox, and Safari were not run in this environment.
 
 This application was implemented by Grok-4.7 using the Grok Build coding agent.
